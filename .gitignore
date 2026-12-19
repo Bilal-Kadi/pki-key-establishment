@@ -1,0 +1,27 @@
+# Runtime-generated keys and certificates (never commit private keys!)
+ca_data/
+client_data_*/
+*.pem
+certificate.json
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging / build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
